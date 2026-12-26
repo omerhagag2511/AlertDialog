@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
      */
     private void showMessage() {
         AlertDialog.Builder builder = new AlertDialog.Builder(this);
-        builder.setMessage("This is a simple message");
+        builder.setMessage("This is a message");
         builder.show();
     }
 
@@ -140,7 +140,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
      * Changes the background of the screen to a random color.
      */
     private void setRandomColor() {
-        int color = random.nextInt(256);
-        screen.setBackgroundColor(Color.rgb(color, color, color));
+        int red = random.nextInt(256);
+        int green = random.nextInt(256);
+        int blue = random.nextInt(256);
+        screen.setBackgroundColor(Color.rgb(red, green, blue));
     }
 }
