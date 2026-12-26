@@ -19,9 +19,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import java.util.Random;
 public class MainActivity extends AppCompatActivity {
 
-    private View screen;
-    private Button button1, button2, button3, button4, button5;
-    private Random random = new Random();
+    View screen;
+    Button button1, button2, button3, button4, button5;
+    Random random = new Random();
 
     /**
      * Creates the screen and connects the buttons to the click listener.
@@ -140,10 +140,8 @@ public class MainActivity extends AppCompatActivity {
      * Changes the background of the screen to a random color.
      */
     private void setRandomColor() {
-        int red = random.nextInt(256);
-        int green = random.nextInt(256);
-        int blue = random.nextInt(256);
-        screen.setBackgroundColor(Color.rgb(red, green, blue));
+        int color = random.nextInt(256);
+        screen.setBackgroundColor(Color.rgb(color, color, color));
     }
 }
 }
