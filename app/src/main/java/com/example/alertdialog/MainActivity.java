@@ -17,7 +17,7 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.Random;
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends AppCompatActivity implements View.OnClickListener {
 
     View screen;
     Button button1, button2, button3, button4, button5;
@@ -143,5 +143,4 @@ public class MainActivity extends AppCompatActivity {
         int color = random.nextInt(256);
         screen.setBackgroundColor(Color.rgb(color, color, color));
     }
-}
 }
